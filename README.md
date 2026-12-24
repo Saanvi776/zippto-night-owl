@@ -2,7 +2,7 @@
 
 Night orders lose money: contribution margin is -21.52 rupees per order by night and +97.17 by day.
 
-- Dashboard: ADD LINK
+- Dashboard: https://zippto-nightowl.streamlit.app/
 - Report and CFO memo: report.pdf
 - Answer table: outputs/answer_table.md
 
